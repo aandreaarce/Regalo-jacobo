@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For Jacobo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="#home">Our first Christmas</a>
+    <a href="#story">How we started</a>
+    <a href="#letter">A little letter for you</a>
+    <a href="#gift">A little gift</a>
+    <a href="#meaning">Time to open</a>
+  </nav>
+
+  <section id="home" class="view">
+    <h1>Merry Christmas babe</h1>
+    <p class="es">Feliz Navidad Jacobo</p>
+    <p class="before-gifts">Before you open your presents, please go through this whole page first babe, I'm looking at you from here ✨</p>
+    <p>Touch any ornament on our digital tree to see our best memories together</p>
+
+    <!-- Aquí dibujará JavaScript el árbol y las bolitas de colores -->
+    <div class="tree" id="tree"></div>
+  </section>
+
+  <!-- Ventana (Lightbox) para rascar la foto y leer el texto -->
+  <div id="lightbox" class="lightbox hidden">
+    <div class="lb-card">
+      <button id="close-lb" aria-label="Close">×</button>
+      <div class="lb-scratch-box" id="lb-scratch-box">
+        <img id="lb-img" src="" alt="Our memory">
+        <canvas id="lb-canvas"></canvas>
+      </div>
+      <p id="lb-caption" class="lb-caption"></p>
+      <span class="lb-hint">Scratch with love hahaha</span>
+    </div>
+  </div>
+
+  <section id="story" class="view">
+    <h2>How we started</h2>
+    <!-- Contador de días juntos -->
+    <p>Together since 22 June 2026, and counting:</p>
+    <div class="count" id="count"></div>
+
+    <div class="story">
+      <div>
+        <h3>22 June 2026</h3>
+        <p>It was the best day of my life because you asked me to be yours at the airport, which is a place that I love, and it was just WOOW perfect babe.</p>
+        <div class="story-photos">
+          <img src="fotos/jun22-1.jpg" alt="Alicante airport">
+          <img src="fotos/jun22-2.jpg" alt="Alicante airport">
+          <img src="fotos/jun22-3.jpg" alt="Alicante airport">
+          <img src="fotos/jun22-4.jpg" alt="Alicante airport">
+          <img src="fotos/jun22-5.jpg" alt="Alicante airport">
+        </div>
+      </div>
+
+      <div>
+        <h3>19 August 2026</h3>
+        <p>The first time we were together again, but now as boyfriend and girlfriend.</p>
+        <div class="story-photos">
+          <img src="fotos/aug19-1.jpg" alt="19 August 2026">
+          <img src="fotos/aug19-2.jpg" alt="19 August 2026">
+        </div>
+      </div>
+
+      <div>
+        <h3>25 September 2026</h3>
+        <p>Your birthday together in BARCELONA was just amazing, and more than that I loved going with you on such a special day. I hope next year your birthday is even more special than this year, and I'm really happy that you chose me to be with you that day.</p>
+        <div class="story-photos">
+          <img src="fotos/sep25-1.jpg" alt="Barcelona">
+          <img src="fotos/sep25-2.jpg" alt="Barcelona">
+          <img src="fotos/sep25-3.jpg" alt="Barcelona">
+        </div>
+      </div>
+
+      <div>
+        <h3>17 October 2026</h3>
+        <p>An ufff wow crazy trip. I know we had problems on the way, but it's fine, we can always manage babe, and don't worry about anything, I'll always be here to wake you up when you fall asleep. But the most important thing was how you showed me what you love, and yeah you are right, it's a beautiful experience, soooo fun and I would love to see more like that.</p>
+        <div class="story-photos">
+          <img src="fotos/oct17-1.jpg" alt="17 October 2026">
+          <img src="fotos/oct17-2.jpg" alt="17 October 2026">
+        </div>
+      </div>
+
+      <div>
+        <h3>7 November 2026</h3>
+        <p>The last time we were together before you went to Australia. I really missed you when you were there, but I never want to make you feel like you can't go somewhere. We are strong and we can do everything, and like you told me, if you want to go to the other side of the world I will wait for you and stay with you every day of my life until I see you again.</p>
+        <div class="story-photos">
+          <img src="fotos/nov7-1.jpg" alt="7 November 2026">
+          <img src="fotos/nov7-2.jpg" alt="7 November 2026">
+          <img src="fotos/nov7-3.jpg" alt="7 November 2026">
+          <img src="fotos/nov7-4.jpg" alt="7 November 2026">
+        </div>
+      </div>
+
+      <div>
+        <h3>5 December 2026</h3>
+        <p>My best birthday month of my life, like on the same level as when I had my parties when I was in kindergarten. You make everything soooo special, just being with you is something special, ALWAYS babe.</p>
+        <div class="story-photos">
+          <img src="fotos/dec5-1.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-2.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-3.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-4.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-5.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-6.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-8.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-9.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-10.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-11.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-12.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-13.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-14.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-15.jpg" alt="5 December 2026">
+          <img src="fotos/dec5-17.jpg" alt="5 December 2026">
+        </div>
+      </div>
+
+      <div>
+        <h3>20 December 2026</h3>
+        <p>Our first time at the cinema. It's crazy to have this after six months together, but I love doing different things with you and I would repeat everything with you, and I don't want to change anything about this and what we have.</p>
+        <div class="story-photos">
+          <img src="fotos/dec20-1.jpg" alt="Cinema">
+          <img src="fotos/dec20-2.jpg" alt="Cinema">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="letter" class="view">
+    <p class="letter-prompt" id="letter-prompt">Tap to open something ✨</p>
+
+    <div class="envelope-stage">
+      <!-- Sobre interactivo -->
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open your Christmas letter">
+        <div class="env-back"></div>
+        <div class="env-flap"></div>
+        <div class="env-front"></div>
+        <div class="wax-seal">❤</div>
+      </div>
+
+      <!-- Carta estilo pergamino (aparece al abrir el sobre) -->
+      <article class="parchment" id="parchment">
+        <span class="parchment-corner top">❦</span>
+        <h2>My first Christmas letter for you</h2>
+        <p class="letter-date">December 2026</p>
+        <p>Jacobo,</p>
+        <p>
+          First of all, Merry Christmas babe! I hope you like your presents and that you enjoy them as much as I enjoyed preparing them for you. I wanted to make this Christmas special for us, and I hope it is. I love you so much and I'm really happy to have you in my life.
+        </p>
+        <p>
+          I can't say it enough, you mean everything to me. You are an INCREDIBLE, AMAZING, PERFECT person in the world/universe, and I'm so happy to have met you that day and started talking with you.
+        </p>
+        <p>
+          I don't know if you can see how you are, but I really admire you—like how you are with a lot of people, it's just wow, you have a BIG heart and ufff idk how to explain how I'm feeling with you. You are the love of my life because you are everything that I need and want. You have everything to be the best person in the world, and you are so beautiful inside and outside, of course.
+        </p>
+        <p>
+          I just want to plan more things together and see the whole world with you, walk the shortest 40 minutes in a city that I don't know, and plan the little things like where to eat or sleep, or just watch fireworks, sunsets, sunrises, or stay at the beach, or go somewhere to see the mountains—whatever, I just want to see everything with you.
+        </p>
+        <p>
+          Probably I'm not perfect (just a little), maybe sometimes I'm a bit overwhelmed or something like that, but never doubt that I'll always love you babe. And if we have problems we can talk and solve them—when that moment happens (I hope it never happens), I just want you to know that I love you and I will always love you, I will never let you go, I will always be here for you and I will always support you in everything you do.
+        </p>
+        <p>
+          For me, you are the winner against everybody, you are the best boyfriend in the world, and you are THE LOVE OF MY LIFE.
+        </p>
+        <p class="letter-sign">With all my love and programming,<br><strong>Andrea, the love of your life</strong></p>
+        <button class="close-letter" id="close-letter">Close envelope</button>
+      </article>
+    </div>
+  </section>
+
+  <section id="gift" class="view">
+    <h2>A little gift for you</h2>
+    <p>Okay, I can't buy you a real car YET... so here is your official Dream Garage. Pick the one you want me to owe you one day and reserve it!</p>
+
+    <div class="garage-grid">
+      <div class="car-card" data-car="Cupra Leon VZ3 Design Edition" data-img="fotos/cupra-leon.jpg">
+        <div class="car-badge">Option 1</div>
+        <img class="car-img" src="fotos/cupra-leon.jpg" alt="Cupra Leon VZ3 Design Edition">
+        <h3>Cupra Leon VZ3 Design Edition</h3>
+        <p class="car-note">Fast, sleek and ready for our road trips.</p>
+        <button class="pick-car-btn">Reserve this one</button>
+      </div>
+
+      <div class="car-card" data-car="Cupra Raval VZ Extreme" data-img="fotos/cupra-raval.jpg">
+        <div class="car-badge">Option 2</div>
+        <img class="car-img" src="fotos/cupra-raval.jpg" alt="Cupra Raval VZ Extreme">
+        <h3>Cupra Raval VZ Extreme</h3>
+        <p class="car-note">Small, sporty and full of attitude.</p>
+        <button class="pick-car-btn">Reserve this one</button>
+      </div>
+
+      <div class="car-card" data-car="MG IM5" data-img="fotos/mg-im5.jpg">
+        <div class="car-badge">Option 3</div>
+        <img class="car-img" src="fotos/mg-im5.jpg" alt="MG IM5">
+        <h3>MG IM5</h3>
+        <p class="car-note">Future vibes and smooth drives together.</p>
+        <button class="pick-car-btn">Reserve this one</button>
+      </div>
+    </div>
+
+    <div id="voucher" class="voucher hidden">
+      <p class="voucher-tag">OFFICIAL PROMISE VOUCHER · RESERVED</p>
+      <h3>1 × <span id="selected-car"></span></h3>
+      <img id="voucher-car-img" class="voucher-car-img" src="" alt="Reserved car">
+      <p>Valid for: <strong>Jacobo</strong> · Redeemable when we're rich & famous (or sooner). Includes unlimited rides with Andrea as DJ and co-pilot.</p>
+      <p class="voucher-sign">Signed with love, <strong>Andrea</strong></p>
+    </div>
+  </section>
+
+  <section id="meaning" class="view">
+    <h2>Why I chose your gifts</h2>
+    <p class="meaning-intro">I'm not going to tell you what they are yet... you have to open them! But here is what each one means to me.</p>
+
+    <div class="meaning-grid">
+      <article class="meaning-card">
+        <span class="meaning-num">Gift 01</span>
+        <h3>To keep you warm with your low temperatures</h3>
+        <p>For the cold days and especially for the days when I can't be there to cuddle you. I want you to feel close to me every time you use it.</p>
+      </article>
+
+      <article class="meaning-card">
+        <span class="meaning-num">Gift 02</span>
+        <h3>Just for you</h3>
+        <p>Something for your everyday moments, made especially with you in mind. Every time you start your morning or take a little break, I want you to look at it and remember it's yours, that I'm always thinking of you, and that you are the best, always.</p>
+      </article>
+
+      <article class="meaning-card">
+        <span class="meaning-num">Gift 03</span>
+        <h3>Every side of us</h3>
+        <p>Six months together—I won't say anything else, it's just a little reminder of us together, how amazing we make this, and how we are stronger now than that day.</p>
+      </article>
+    </div>
+
+    <p class="meaning-end">Okay, now you can open them! Merry Christmas babe, I LOVE YOU SO SO MUCH, I hope you like them! ❤</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -3,8 +3,8 @@ const SINCE = Date.UTC(2026, 5, 22, 0, 0, 0);
 
 // Lista de 23 fotos (sin la foto 7) con su texto/descripción
 const PHOTOS = [
-  { src: "fotos/foto1.jpg", cap: "Photo 1: add a caption" },
-  { src: "fotos/foto2.jpg", cap: "Photo 2: add a caption" },
+  { src: "fotos/foto1.jpg", cap: "20-06-2026" },
+  { src: "fotos/foto2.jpg", cap: "21-06-2026" },
   { src: "fotos/foto3.jpg", cap: "Photo 3: add a caption" },
   { src: "fotos/foto4.jpg", cap: "Photo 4: add a caption" },
   { src: "fotos/foto5.jpg", cap: "Photo 5: add a caption" },
